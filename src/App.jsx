@@ -21,6 +21,7 @@ import Support from '@/pages/Support';
 import AdminCompliance from '@/pages/AdminCompliance';
 import Integrations from '@/pages/Integrations';
 import Connect from '@/pages/Connect';
+import Handoff from '@/pages/Handoff';
 import Exchange from '@/pages/Exchange';
 import ExchangeAssistant from '@/pages/ExchangeAssistant';
 import ExchangeRoom from '@/pages/ExchangeRoom';
@@ -86,6 +87,7 @@ const AuthenticatedApp = () => {
           <Route path="/deliverables" element={<Deliverables />} />
           <Route path="/integrations" element={<Integrations />} />
           <Route path="/connect" element={<Connect />} />
+          <Route path="/handoff" element={<Handoff />} />
           <Route path="/exchange" element={<Exchange />} />
           <Route path="/exchange/assistant" element={<ExchangeAssistant />} />
           <Route path="/exchange/rooms/:roomId" element={<ExchangeRoom />} />
